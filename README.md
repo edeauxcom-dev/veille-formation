@@ -6,3 +6,4 @@ Veille formation mensuelle e-Déaux, affichée sur edeaux.com/veille.html
 - `gabarit.json` : mise en page
 
 Règles de sources contrôlées par `generer.py` : 2 articles maximum par média et par rubrique. Champ facultatif `"recoupe": {"source": "...", "url": "..."}` : seconde source, sur un autre site, affichée sur la carte.
+Champ facultatif `libelle` dans `recoupe` : mettre "À compléter avec" quand la seconde source éclaire le sujet sans confirmer l'article (la confiance reste alors `probable`).

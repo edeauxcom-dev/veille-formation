@@ -38,7 +38,7 @@ def e(x):
 m=MOIS[mo-1]; acc=['acc-em','acc-mt','acc-sl','acc-fi']
 def carte(i,a):
     lim=f'<p class="card-limite">À nuancer : {e(a["limite"])}</p>' if a.get('limite') else ''
-    rec=f'<p class="card-limite">Recoupé avec : <a href="{html.escape(a["recoupe"]["url"])}" target="_blank" rel="noopener">{e(a["recoupe"]["source"])}</a></p>' if a.get('recoupe') else ''
+    rec=f'<p class="card-limite">{e(a["recoupe"].get("libelle","Recoupé avec"))} : <a href="{html.escape(a["recoupe"]["url"])}" target="_blank" rel="noopener">{e(a["recoupe"]["source"])}</a></p>' if a.get('recoupe') else ''
     return f'''<article class="card"><div class="card-accent {acc[i%4]}"></div><div class="card-body"><div class="card-tag">{e(a["theme"])}</div><h3 class="card-title">{e(a["titre"])}</h3><div class="card-meta"><span class="conf">{CONF[a["confiance"]]}</span></div><p>{e(a["resume"])}</p><ul>{"".join(f"<li>{e(x)}</li>" for x in a["points"])}</ul><div class="card-tendance">⚡ En pratique : {e(a["pratique"])}</div>{rec}{lim}</div><div class="card-footer"><span>{a["date"]} · {e(a["source"])}</span><a href="{e(a["url"])}" target="_blank" rel="noopener" class="card-source-link">Lire la source →</a></div></article>'''
 def ban(img,t,s): return f'<div class="section-banner"><img src="https://images.unsplash.com/{img}?w=1000&q=80" alt=""><div class="section-banner-overlay"><div class="section-banner-text"><h2>{t}</h2><p>{s} · {m} {an}</p></div></div></div>'
 grille=lambda s:'<div class="cards-grid">'+''.join(carte(i,a) for i,a in enumerate(d[s]))+'</div>'

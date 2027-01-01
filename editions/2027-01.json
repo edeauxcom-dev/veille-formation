@@ -1,26 +1,284 @@
-{"publie_le":"01/01/2027",
-"intro":"Au menu de janvier : l'aide à l'embauche d'apprentis est reconduite, le CPF se resserre, et côté pédagogie une question revient partout : comment utiliser l'IA sans court-circuiter l'apprentissage ?",
-"pedago":[
-{"theme":"IA et apprentissage","titre":"L'IA en second regard, pas à la place de l'effort","date":"18/12/2026","source":"EdTech Actu","confiance":"probable","url":"https://edtechactu.com/digital-learning/lia-doit-etre-un-second-regard-plutot-quun-substitut-a-leffort-intellectuel/","resume":"Le technopédagogue Rochane Kherbouche met en garde contre la \"dette cognitive\". Son critère est simple : déléguer reste sain tant que l'apprenant sait vérifier et défendre le résultat.","points":["Évaluer aussi le chemin : brouillons, journal de bord, choix justifiés","Ajouter un court oral de 5 à 10 minutes sur le livrable","Tester ses évaluations : une IA peut-elle les réussir ?"],"pratique":"indiquez sur chaque activité si l'IA est interdite, permise ou attendue.","limite":"c'est l'avis d'un expert ; l'étude du MIT citée porte sur un petit échantillon."},
-{"theme":"IA et conception","titre":"Le temps caché de la conception avec l'IA","date":"28/12/2026","source":"Anne-Marie Cuinier, Le Déclic","confiance":"probable","url":"https://annemariecuinier.substack.com/p/bilan-2026-votre-equipe-learning-edace5c3","resume":"L'IA accélère la production, mais le calcul oublie souvent la préparation des consignes, la vérification et les corrections. Et un gain individuel ne devient pas tout seul un gain d'équipe.","points":["Mesurer tout le processus, pas seulement la production","Mettre en commun les pratiques qui marchent","Réinvestir le temps gagné dans l'expérience apprenant"],"pratique":"chronométrez un module de bout en bout, relecture comprise, avant d'annoncer un gain.","limite":"retour d'expérience, sans données chiffrées."},
-{"theme":"Ludopédagogie","titre":"Jeu et mémorisation : un an d'études passé en revue","date":"23/12/2026","source":"Blog Kahoot!","confiance":"probable","url":"https://kahoot.com/blog/2026/12/23/kahoot-impact-what-a-year-of-research-taught-us-about-game-based-learning/","resume":"Kahoot! rassemble des recherches récentes sur le jeu en formation. Dans l'une d'elles, des internes en soins intensifs passés par une compétition ludique obtiennent 14,2/20 après 30 jours, contre 9,8 pour les autres.","points":["Réviser par le jeu est jugé moins anxiogène par les étudiants","L'anonymat aide à oser les questions difficiles","En mathématiques, une revue porte sur 45 études et plus de 4 300 élèves"],"pratique":"gardez le quiz pour s'entraîner, sans note, et refaites-le quelques semaines plus tard.","limite":"la synthèse vient d'un éditeur qui vend l'outil étudié (article en anglais)."},
-{"theme":"Conception d'activité","titre":"Transformer une scène de film en activité de 25 minutes","date":"22/12/2026","source":"Thot Cursus","confiance":"probable","url":"https://cursus.edu/fr/37250/du-film-a-la-competence-comment-transformer-une-scene-en-activite-dapprentissage-de-langlais","resume":"On part de la compétence visée, pas du film. Un extrait très court, une pause avant la réplique clé, des hypothèses, puis une mise en situation. Pensée pour l'anglais, la méthode se transpose bien à la vente ou au management.","points":["Extrait de 30 secondes à 2 minutes, avec peu de personnages","Quatre temps : anticiper, écouter, préparer à deux, présenter","Trois critères simples pour évaluer la réponse"],"pratique":"coupez une scène de négociation juste avant la réponse et faites jouer la suite.","limite":"vérifiez les droits de diffusion avant usage en formation."},
-{"theme":"Sciences cognitives","titre":"Quand l'hétérogénéité du groupe devient un levier","date":"16/12/2026","source":"Ludomag","confiance":"probable","url":"https://www.ludomag.com/2026/12/16/neuroeducation-et-numerique-quand-lheterogeneite-des-eleves-devient-un-levier-de-reussite/","resume":"À Aubervilliers, deux enseignantes ont mené deux ans de recherche-action avec le laboratoire LaPsyDé (CNRS), autour de la métacognition et de la coopération. Le projet a reçu un prix \"Chercheurs en actes\" 2026.","points":["Évaluation entre pairs et grilles d'autoévaluation","Entretiens individuels et retours réguliers","Deux fois moins de sanctions que dans les classes témoins, selon les enseignantes"],"pratique":"terminez une séance par \"j'ai compris, je sais refaire, je peux l'expliquer\", puis formez les binômes.","limite":"une seule classe de collège, résultats présentés par les enseignantes elles-mêmes."},
-{"theme":"Métier de formateur","titre":"Sept compétences de formateur pour 2027","date":"02/12/2026","source":"Digiformag","confiance":"probable","url":"https://www.digiformag.com/7-competences-des-formateurs-pour-2027-passer-du-parcours-suivi-a-lapprentissage-reel/","resume":"Avoir suivi un parcours ne prouve pas qu'on a appris. À partir, entre autres, d'une étude prospective de la branche (AKTO), l'article recentre le métier sur le diagnostic, la scénarisation et la preuve des acquis.","points":["Diagnostiquer avant de dérouler","Concevoir moins, mais mieux","Évaluer l'appris plutôt que le suivi"],"pratique":"en équipe, chacun se positionne sur les sept points et choisit celui du trimestre."}
-],
-"reg":[
-{"theme":"Apprentissage","titre":"Aide à l'embauche d'apprentis : reconduite en 2027","date":"31/12/2026","source":"OCAPIAT","confiance":"fiable","url":"https://www.ocapiat.fr/les-aides-a-lembauche-dapprentis-sont-prolongees-en-2027/","resume":"Le décret n° 2026-1306 du 28 décembre 2026, paru au Journal officiel du 30 décembre, prolonge l'aide exceptionnelle avec les montants et conditions de mars 2026.","points":["Moins de 250 salariés : jusqu'à 5 000 € (niveaux 3 et 4), 4 500 € (niveau 5), 2 000 € (niveaux 6 et 7)","250 salariés et plus : 2 000 €, 1 500 € et 750 €, sous condition de quota d'alternants","Apprenti reconnu travailleur handicapé : jusqu'à 6 000 €"],"pratique":"actualisez vos argumentaires entreprises avec le bon montant par niveau de diplôme."},
-{"theme":"CPF","titre":"Loi de finances 2027 : le CPF coûtera plus cher à certains titulaires","date":"31/12/2026","source":"CPFormation","confiance":"probable","url":"https://cpformation.com/loi-de-finances-2027-cpf-vae-alternance/","resume":"La loi n° 2026-1330 du 30 décembre 2026 prévoit une majoration de la participation du titulaire. Son montant n'est pas fixé par la loi et plusieurs textes d'application manquent encore.","points":["Exemptions annoncées : VAE, bilan de compétences, certaines certifications prioritaires, entre autres","Demandeurs d'emploi : fin de la dispense automatique, participation de 150 € sauf exceptions","VAE : un portail national attendu au plus tard le 1er mai 2027"],"pratique":"n'annoncez aucun nouveau reste à charge chiffré avant la parution des textes.","limite":"lecture d'un média spécialisé qui vend des services aux organismes ; à confirmer sur Légifrance."},
-{"theme":"Apprentissage","titre":"Contrats en alternance : une plateforme nationale de dépôt","date":"29/12/2026","source":"Revue Fiduciaire","confiance":"fiable","url":"https://www.revue-fiduciaire.com/actualite/article/la-loi-de-finances-pour-2027-facilite-le-depot-des-contrats-d-apprentissage-et-de-professionnalisation-82734c24-a953-4258-b565-ebdeaddd1515","resume":"Les contrats d'apprentissage et de professionnalisation seront déposés sur une plateforme numérique nationale, au plus tard le 31 octobre 2027.","points":["Le dépôt auprès de l'OPCO prendra fin à une date fixée par décret","Rien ne change tant que ce décret n'est pas paru"],"pratique":"prévoyez une mise à jour de vos modes d'emploi entreprises avant la rentrée de septembre."},
-{"theme":"CPF","titre":"Absence à l'examen : le motif légitime est défini","date":"26/12/2026","source":"CPFormation","confiance":"fiable","url":"https://cpformation.com/cpf-absence-examen-motif-legitime-decret-27-decembre/","resume":"Le décret n° 2026-1250 du 22 décembre 2026 précise ce qui peut excuser une absence à l'examen d'une formation payée par le CPF. Il s'applique depuis le 27 décembre.","points":["Circonstances indépendantes de la volonté du titulaire, appréciées au cas par cas","La Caisse des dépôts juge le motif, pas l'organisme","Ni liste de justificatifs ni délai fixés par le texte"],"pratique":"gardez une trace datée des convocations, présences, absences et reports."},
-{"theme":"Financement","titre":"France compétences : le budget 2027 est voté","date":"17/12/2026","source":"France compétences","confiance":"certain","url":"https://www.francecompetences.fr/app/uploads/2026/12/CA_17122026_Point_5a_Deliberation_42_Budget-previsionnel-2027.pdf","resume":"La délibération n° 2026-12-42 fixe le budget prévisionnel : 11,46 Md€ de ressources pour 11,12 Md€ d'emplois.","points":["CPF : 1 Md€","Alternance : 8,2 Md€, dont 4,56 Md€ de péréquation entre branches"],"pratique":"utile pour construire vos hypothèses 2027, sans en déduire un niveau de prise en charge par contrat."},
-{"theme":"Insertion","titre":"Six mois après, 61 % des apprentis sortants sont en emploi","date":"17/12/2026","source":"DEPP, Note d'information n° 26.56","confiance":"certain","url":"https://www.education.gouv.fr/depp/insertion-professionnelle-des-apprentis-de-niveau-cap-bts-six-mois-apres-leur-sortie-d-etudes-en-507222","resume":"Le taux d'emploi salarié en janvier 2026 des apprentis de niveau CAP à BTS qui ne poursuivent pas d'études recule de 1,4 point sur un an.","points":["CAP : 55 %","Bac pro et BTS : 63 %","Brevet professionnel : 71 %"],"pratique":"installez un atelier \"plan de sortie\" dès le dernier trimestre du parcours."},
-{"theme":"Compétences","titre":"Plus d'un diplômé de la voie pro sur deux change de spécialité","date":"17/12/2026","source":"Céreq Bref n° 496","confiance":"certain","url":"https://www.cereq.fr/publications/cereq-bref/voie-professionnelle-se-former-dans-une-specialite-travailler-dans-une","resume":"Trois ans après leur sortie, 56,6 % des 2 947 diplômés suivis travaillent hors de leur domaine de formation. Pas de perte de salaire significative à profil comparable, mais moins de CDI.","points":["CDI : 58 % hors spécialité, contre 75 % dans la spécialité","Épanouissement au travail : 47 % contre 63 %"],"pratique":"faites nommer à chaque apprenant trois compétences transférables et un métier voisin.","limite":"données recueillies en 2020 ; les liens observés ne sont pas des causes."}
-],
-"priorites":[
-{"role":"Formateurs","titre":"Poser la règle du jeu de l'IA","texte":"Interdite, permise ou attendue : dites-le activité par activité, et ajoutez un court oral pour vérifier ce qui est vraiment acquis."},
-{"role":"Ingénieurs pédagogiques","titre":"Mesurer le vrai temps gagné","texte":"Comptez aussi les consignes, la relecture et les corrections, puis réinvestissez le gain dans l'expérience apprenant."},
-{"role":"Responsables d'OF et de CFA","titre":"Mettre à jour l'information client","texte":"Aide à l'embauche confirmée, CPF en attente de textes : séparez clairement ce qui est acquis de ce qui reste à préciser."}],
-"chiffres":[{"valeur":"5 000 €","label":"Aide maximale, niveaux 3 et 4, moins de 250 salariés"},{"valeur":"61 %","label":"Apprentis sortants en emploi à six mois"},{"valeur":"1 Md€","label":"Budget CPF 2027"}],
-"actions":["Mettre à jour les montants d'aide à l'embauche dans vos supports entreprises.","Vérifier que convocations et présences aux examens CPF sont tracées et datées.","Ajouter une consigne IA explicite à une évaluation, puis la tester avec une IA.","Essayer une activité \"scène coupée\" de 25 minutes dans une séance existante."],
-"radar":[{"quand":"Date inconnue","titre":"Textes CPF","texte":"Montant de la majoration et liste des certifications prioritaires."},{"quand":"1er mai 2027","titre":"Portail VAE","texte":"Date limite annoncée pour son ouverture."},{"quand":"31 octobre 2027","titre":"Dépôt des contrats","texte":"Date limite de bascule vers la plateforme nationale."}]}
+{
+ "publie_le": "01/01/2027",
+ "intro": "Au menu de janvier : l'aide à l'embauche d'apprentis est reconduite, le CPF se resserre, et côté pédagogie une question revient partout : comment utiliser l'IA sans court-circuiter l'apprentissage ?",
+ "pedago": [
+  {
+   "theme": "IA et apprentissage",
+   "titre": "L'IA en second regard, pas à la place de l'effort",
+   "date": "18/12/2026",
+   "source": "EdTech Actu",
+   "confiance": "probable",
+   "url": "https://edtechactu.com/digital-learning/lia-doit-etre-un-second-regard-plutot-quun-substitut-a-leffort-intellectuel/",
+   "resume": "Le technopédagogue Rochane Kherbouche met en garde contre la \"dette cognitive\". Son critère est simple : déléguer reste sain tant que l'apprenant sait vérifier et défendre le résultat.",
+   "points": [
+    "Évaluer aussi le chemin : brouillons, journal de bord, choix justifiés",
+    "Ajouter un court oral de 5 à 10 minutes sur le livrable",
+    "Tester ses évaluations : une IA peut-elle les réussir ?"
+   ],
+   "pratique": "indiquez sur chaque activité si l'IA est interdite, permise ou attendue.",
+   "limite": "c'est l'avis d'un expert ; l'étude du MIT citée porte sur un petit échantillon.",
+   "recoupe": {
+    "libelle": "À compléter avec",
+    "source": "une étude américaine sur IA et mémorisation (prépublication, 2026, en anglais)",
+    "url": "https://arxiv.org/abs/2605.21629"
+   }
+  },
+  {
+   "theme": "IA et conception",
+   "titre": "Le temps caché de la conception avec l'IA",
+   "date": "28/12/2026",
+   "source": "Anne-Marie Cuinier, Le Déclic",
+   "confiance": "fiable",
+   "url": "https://annemariecuinier.substack.com/p/bilan-2026-votre-equipe-learning-edace5c3",
+   "resume": "L'IA accélère la production, mais le calcul oublie souvent la préparation des consignes, la vérification et les corrections. Et un gain individuel ne devient pas tout seul un gain d'équipe.",
+   "points": [
+    "Selon Workday, environ 37 % du temps gagné avec l'IA repart en corrections",
+    "Mettre en commun les pratiques qui marchent",
+    "Réinvestir le temps gagné dans l'expérience apprenant"
+   ],
+   "pratique": "chronométrez un module de bout en bout, relecture comprise, avant d'annoncer un gain.",
+   "limite": "le chiffre de Workday, éditeur de logiciels, ne porte pas sur les seuls métiers de la formation.",
+   "recoupe": {
+    "source": "Workday (juillet 2026, en anglais)",
+    "url": "https://www.workday.com/en-us/perspectives/hr/2026/07/ai-speed-fix-rework.html"
+   }
+  },
+  {
+   "theme": "Ludopédagogie",
+   "titre": "Jeu et mémorisation : un an d'études passé en revue",
+   "date": "23/12/2026",
+   "source": "Blog Kahoot!",
+   "confiance": "fiable",
+   "url": "https://kahoot.com/blog/2026/12/23/kahoot-impact-what-a-year-of-research-taught-us-about-game-based-learning/",
+   "resume": "Kahoot! rassemble des recherches récentes sur le jeu en formation. Dans l'une d'elles, des internes en soins intensifs passés par une compétition ludique obtiennent 14,2/20 après 30 jours, contre 9,8 pour les autres.",
+   "points": [
+    "Réviser par le jeu est jugé moins anxiogène par les étudiants",
+    "L'anonymat aide à oser les questions difficiles",
+    "En mathématiques, une revue porte sur 45 études et plus de 4 300 élèves"
+   ],
+   "pratique": "gardez le quiz pour s'entraîner, sans note, et refaites-le quelques semaines plus tard.",
+   "limite": "la synthèse vient d'un éditeur qui vend l'outil. L'étude sur les internes est un pilote : un seul hôpital, 44 répondants comparés, tous volontaires.",
+   "recoupe": {
+    "source": "l'étude d'origine, ATS Scholar (août 2025, en anglais)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12503049/"
+   }
+  },
+  {
+   "theme": "Conception d'activité",
+   "titre": "Transformer une scène de film en activité de 25 minutes",
+   "date": "22/12/2026",
+   "source": "Thot Cursus",
+   "confiance": "probable",
+   "url": "https://cursus.edu/fr/37250/du-film-a-la-competence-comment-transformer-une-scene-en-activite-dapprentissage-de-langlais",
+   "resume": "On part de la compétence visée, pas du film. Un extrait très court, une pause avant la réplique clé, des hypothèses, puis une mise en situation. Pensée pour l'anglais, la méthode se transpose bien à la vente ou au management.",
+   "points": [
+    "Extrait de 30 secondes à 2 minutes, avec peu de personnages",
+    "Quatre temps : anticiper, écouter, préparer à deux, présenter",
+    "Trois critères simples pour évaluer la réponse"
+   ],
+   "pratique": "coupez une scène de négociation juste avant la réponse et faites jouer la suite.",
+   "limite": "l'effet des sous-titres dépend du niveau : ils peuvent gêner les plus avancés. Vérifiez aussi les droits de diffusion.",
+   "recoupe": {
+    "libelle": "À compléter avec",
+    "source": "The Conversation",
+    "url": "https://theconversation.com/pour-apprendre-une-langue-etrangere-les-films-sous-titres-sont-ils-utiles-177169"
+   }
+  },
+  {
+   "theme": "Sciences cognitives",
+   "titre": "Quand l'hétérogénéité du groupe devient un levier",
+   "date": "16/12/2026",
+   "source": "Ludomag",
+   "confiance": "probable",
+   "url": "https://www.ludomag.com/2026/12/16/neuroeducation-et-numerique-quand-lheterogeneite-des-eleves-devient-un-levier-de-reussite/",
+   "resume": "À Aubervilliers, deux enseignantes ont mené deux ans de recherche-action avec le laboratoire LaPsyDé (CNRS), autour de la métacognition et de la coopération. Le projet a reçu un prix \"Chercheurs en actes\" 2026.",
+   "points": [
+    "Évaluation entre pairs et grilles d'autoévaluation",
+    "Entretiens individuels et retours réguliers",
+    "Deux fois moins de sanctions que dans les classes témoins, selon les enseignantes"
+   ],
+   "pratique": "terminez une séance par \"j'ai compris, je sais refaire, je peux l'expliquer\", puis formez les binômes.",
+   "limite": "une seule classe de collège, résultats présentés par les enseignantes elles-mêmes."
+  },
+  {
+   "theme": "Métier de formateur",
+   "titre": "Sept compétences de formateur pour 2027",
+   "date": "02/12/2026",
+   "source": "Digiformag",
+   "confiance": "fiable",
+   "url": "https://www.digiformag.com/7-competences-des-formateurs-pour-2027-passer-du-parcours-suivi-a-lapprentissage-reel/",
+   "resume": "Avoir suivi un parcours ne prouve pas qu'on a appris. À partir, entre autres, d'une étude prospective de la branche (AKTO), l'article recentre le métier sur le diagnostic, la scénarisation et la preuve des acquis.",
+   "points": [
+    "Diagnostiquer avant de dérouler",
+    "Concevoir moins, mais mieux",
+    "Évaluer l'appris plutôt que le suivi"
+   ],
+   "pratique": "en équipe, chacun se positionne sur les sept points et choisit celui du trimestre.",
+   "recoupe": {
+    "source": "le rapport complet AKTO (novembre 2025)",
+    "url": "https://observatoire.akto.fr/content/uploads/sites/3/2026/04/Organismes-de-Formation-GPEC-Rapport-complet.pdf"
+   },
+   "limite": "le rapport confirme le constat ; la liste des sept compétences est celle de l'article."
+  }
+ ],
+ "reg": [
+  {
+   "theme": "Apprentissage",
+   "titre": "Aide à l'embauche d'apprentis : reconduite en 2027",
+   "date": "31/12/2026",
+   "source": "OCAPIAT",
+   "confiance": "fiable",
+   "url": "https://www.ocapiat.fr/les-aides-a-lembauche-dapprentis-sont-prolongees-en-2027/",
+   "resume": "Le décret n° 2026-1306 du 28 décembre 2026, paru au Journal officiel du 30 décembre, prolonge l'aide exceptionnelle avec les montants et conditions de mars 2026.",
+   "points": [
+    "Moins de 250 salariés : jusqu'à 5 000 € (niveaux 3 et 4), 4 500 € (niveau 5), 2 000 € (niveaux 6 et 7)",
+    "250 salariés et plus : 2 000 €, 1 500 € et 750 €, sous condition de quota d'alternants",
+    "Apprenti reconnu travailleur handicapé : jusqu'à 6 000 €"
+   ],
+   "pratique": "actualisez vos argumentaires entreprises avec le bon montant par niveau de diplôme."
+  },
+  {
+   "theme": "CPF",
+   "titre": "Loi de finances 2027 : le CPF coûtera plus cher à certains titulaires",
+   "date": "31/12/2026",
+   "source": "CPFormation",
+   "confiance": "probable",
+   "url": "https://cpformation.com/loi-de-finances-2027-cpf-vae-alternance/",
+   "resume": "La loi n° 2026-1330 du 30 décembre 2026 prévoit une majoration de la participation du titulaire. Son montant n'est pas fixé par la loi et plusieurs textes d'application manquent encore.",
+   "points": [
+    "Exemptions annoncées : VAE, bilan de compétences, certaines certifications prioritaires, entre autres",
+    "Demandeurs d'emploi : fin de la dispense automatique, participation de 150 € sauf exceptions",
+    "VAE : un portail national attendu au plus tard le 1er mai 2027"
+   ],
+   "pratique": "n'annoncez aucun nouveau reste à charge chiffré avant la parution des textes.",
+   "limite": "lecture d'un média spécialisé qui vend des services aux organismes ; à confirmer sur Légifrance."
+  },
+  {
+   "theme": "Apprentissage",
+   "titre": "Contrats en alternance : une plateforme nationale de dépôt",
+   "date": "29/12/2026",
+   "source": "Revue Fiduciaire",
+   "confiance": "fiable",
+   "url": "https://www.revue-fiduciaire.com/actualite/article/la-loi-de-finances-pour-2027-facilite-le-depot-des-contrats-d-apprentissage-et-de-professionnalisation-82734c24-a953-4258-b565-ebdeaddd1515",
+   "resume": "Les contrats d'apprentissage et de professionnalisation seront déposés sur une plateforme numérique nationale, au plus tard le 31 octobre 2027.",
+   "points": [
+    "Le dépôt auprès de l'OPCO prendra fin à une date fixée par décret",
+    "Rien ne change tant que ce décret n'est pas paru"
+   ],
+   "pratique": "prévoyez une mise à jour de vos modes d'emploi entreprises avant la rentrée de septembre."
+  },
+  {
+   "theme": "CPF",
+   "titre": "Absence à l'examen : le motif légitime est défini",
+   "date": "26/12/2026",
+   "source": "CPFormation",
+   "confiance": "fiable",
+   "url": "https://cpformation.com/cpf-absence-examen-motif-legitime-decret-27-decembre/",
+   "resume": "Le décret n° 2026-1250 du 22 décembre 2026 précise ce qui peut excuser une absence à l'examen d'une formation payée par le CPF. Il s'applique depuis le 27 décembre.",
+   "points": [
+    "Circonstances indépendantes de la volonté du titulaire, appréciées au cas par cas",
+    "La Caisse des dépôts juge le motif, pas l'organisme",
+    "Ni liste de justificatifs ni délai fixés par le texte"
+   ],
+   "pratique": "gardez une trace datée des convocations, présences, absences et reports."
+  },
+  {
+   "theme": "Financement",
+   "titre": "France compétences : le budget 2027 est voté",
+   "date": "17/12/2026",
+   "source": "France compétences",
+   "confiance": "certain",
+   "url": "https://www.francecompetences.fr/app/uploads/2026/12/CA_17122026_Point_5a_Deliberation_42_Budget-previsionnel-2027.pdf",
+   "resume": "La délibération n° 2026-12-42 fixe le budget prévisionnel : 11,46 Md€ de ressources pour 11,12 Md€ d'emplois.",
+   "points": [
+    "CPF : 1 Md€",
+    "Alternance : 8,2 Md€, dont 4,56 Md€ de péréquation entre branches"
+   ],
+   "pratique": "utile pour construire vos hypothèses 2027, sans en déduire un niveau de prise en charge par contrat."
+  },
+  {
+   "theme": "Insertion",
+   "titre": "Six mois après, 61 % des apprentis sortants sont en emploi",
+   "date": "17/12/2026",
+   "source": "DEPP, Note d'information n° 26.56",
+   "confiance": "certain",
+   "url": "https://www.education.gouv.fr/depp/insertion-professionnelle-des-apprentis-de-niveau-cap-bts-six-mois-apres-leur-sortie-d-etudes-en-507222",
+   "resume": "Le taux d'emploi salarié en janvier 2026 des apprentis de niveau CAP à BTS qui ne poursuivent pas d'études recule de 1,4 point sur un an.",
+   "points": [
+    "CAP : 55 %",
+    "Bac pro et BTS : 63 %",
+    "Brevet professionnel : 71 %"
+   ],
+   "pratique": "installez un atelier \"plan de sortie\" dès le dernier trimestre du parcours."
+  },
+  {
+   "theme": "Compétences",
+   "titre": "Plus d'un diplômé de la voie pro sur deux change de spécialité",
+   "date": "17/12/2026",
+   "source": "Céreq Bref n° 496",
+   "confiance": "certain",
+   "url": "https://www.cereq.fr/publications/cereq-bref/voie-professionnelle-se-former-dans-une-specialite-travailler-dans-une",
+   "resume": "Trois ans après leur sortie, 56,6 % des 2 947 diplômés suivis travaillent hors de leur domaine de formation. Pas de perte de salaire significative à profil comparable, mais moins de CDI.",
+   "points": [
+    "CDI : 58 % hors spécialité, contre 75 % dans la spécialité",
+    "Épanouissement au travail : 47 % contre 63 %"
+   ],
+   "pratique": "faites nommer à chaque apprenant trois compétences transférables et un métier voisin.",
+   "limite": "données recueillies en 2020 ; les liens observés ne sont pas des causes."
+  }
+ ],
+ "priorites": [
+  {
+   "role": "Formateurs",
+   "titre": "Poser la règle du jeu de l'IA",
+   "texte": "Interdite, permise ou attendue : dites-le activité par activité, et ajoutez un court oral pour vérifier ce qui est vraiment acquis."
+  },
+  {
+   "role": "Ingénieurs pédagogiques",
+   "titre": "Mesurer le vrai temps gagné",
+   "texte": "Comptez aussi les consignes, la relecture et les corrections, puis réinvestissez le gain dans l'expérience apprenant."
+  },
+  {
+   "role": "Responsables d'OF et de CFA",
+   "titre": "Mettre à jour l'information client",
+   "texte": "Aide à l'embauche confirmée, CPF en attente de textes : séparez clairement ce qui est acquis de ce qui reste à préciser."
+  }
+ ],
+ "chiffres": [
+  {
+   "valeur": "5 000 €",
+   "label": "Aide maximale, niveaux 3 et 4, moins de 250 salariés"
+  },
+  {
+   "valeur": "61 %",
+   "label": "Apprentis sortants en emploi à six mois"
+  },
+  {
+   "valeur": "1 Md€",
+   "label": "Budget CPF 2027"
+  }
+ ],
+ "actions": [
+  "Mettre à jour les montants d'aide à l'embauche dans vos supports entreprises.",
+  "Vérifier que convocations et présences aux examens CPF sont tracées et datées.",
+  "Ajouter une consigne IA explicite à une évaluation, puis la tester avec une IA.",
+  "Essayer une activité \"scène coupée\" de 25 minutes dans une séance existante."
+ ],
+ "radar": [
+  {
+   "quand": "Date inconnue",
+   "titre": "Textes CPF",
+   "texte": "Montant de la majoration et liste des certifications prioritaires."
+  },
+  {
+   "quand": "1er mai 2027",
+   "titre": "Portail VAE",
+   "texte": "Date limite annoncée pour son ouverture."
+  },
+  {
+   "quand": "31 octobre 2027",
+   "titre": "Dépôt des contrats",
+   "texte": "Date limite de bascule vers la plateforme nationale."
+  }
+ ]
+}
