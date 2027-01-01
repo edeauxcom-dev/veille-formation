@@ -28,7 +28,7 @@ if re.search(r'\[\d+\]',json.dumps(d,ensure_ascii=False)): err.append('renvois [
 if err: sys.exit('PUBLICATION REFUSÉE\n- '+'\n- '.join(err))
 def e(x):
     x=re.sub(r' (?=[:;?!€%])|(?<=\d) (?=\d{3}\b)|(?<=n°) |(?<=\d) (?=Md€)','\u00a0',str(x)); return html.escape(x)
- m=MOIS[mo-1]; acc=['acc-em','acc-mt','acc-sl','acc-fi']
+m=MOIS[mo-1]; acc=['acc-em','acc-mt','acc-sl','acc-fi']
 def carte(i,a):
     lim=f'<p class="card-limite">À nuancer : {e(a["limite"])}</p>' if a.get('limite') else ''
     return f'''<article class="card"><div class="card-accent {acc[i%4]}"></div><div class="card-body"><div class="card-tag">{e(a["theme"])}</div><h3 class="card-title">{e(a["titre"])}</h3><div class="card-meta"><span class="conf">{CONF[a["confiance"]]}</span></div><p>{e(a["resume"])}</p><ul>{"".join(f"<li>{e(x)}</li>" for x in a["points"])}</ul><div class="card-tendance">⚡ En pratique : {e(a["pratique"])}</div>{lim}</div><div class="card-footer"><span>{a["date"]} · {e(a["source"])}</span><a href="{e(a["url"])}" target="_blank" rel="noopener" class="card-source-link">Lire la source →</a></div></article>'''
